@@ -1,0 +1,20 @@
+Data Analyst
+
+About the company
+We are a growing software team helping small businesses understand their customers.
+
+Responsibilities
+- Analyze product and customer datasets using Python and SQL.
+- Build clear dashboards and communicate insights to non-technical stakeholders.
+- Work with product managers to define metrics and evaluate experiments.
+
+Required qualifications
+- 3+ years of experience in analytics or a related role.
+- Strong SQL skills and hands-on experience with pandas or a similar data library.
+- Experience presenting findings to cross-functional teams.
+
+Preferred qualifications
+- Experience with Tableau or another business intelligence platform is preferred.
+- Familiarity with statistical modeling or machine learning is a plus.
+
+We offer health insurance, paid time off, and a competitive salary.

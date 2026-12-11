@@ -1,0 +1,18 @@
+MAYA PATEL
+
+SUMMARY
+Data analyst with 4 years of experience turning product and operations data into clear decisions.
+
+EXPERIENCE
+- Built Python and SQL reporting pipelines using pandas, reducing weekly reporting time by 40%.
+- Created Tableau dashboards and presented customer-retention findings to product stakeholders.
+- Presented analysis findings to product, engineering, and operations teams with clear recommendations.
+- Used PostgreSQL and Git to maintain reliable analytics workflows.
+- Collaborated with engineering and operations teams to define measurable product metrics.
+
+PROJECTS
+- Developed a customer churn model with scikit-learn and documented its evaluation and limitations.
+- Automated recurring data checks with Python and pytest.
+
+EDUCATION
+B.S. in Information Systems

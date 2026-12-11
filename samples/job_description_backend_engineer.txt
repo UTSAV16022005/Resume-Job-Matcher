@@ -1,0 +1,20 @@
+Backend Software Engineer
+
+Role overview
+Join a collaborative product team building reliable services for customers.
+
+What you will do
+- Design and maintain REST APIs using Java or Python.
+- Build and operate containerized services with Docker; Kubernetes experience is preferred.
+- Write unit and integration tests and take part in code reviews.
+- Partner with frontend engineers and communicate technical trade-offs clearly.
+
+Required qualifications
+- 3+ years of software engineering experience.
+- Strong knowledge of SQL and PostgreSQL or another relational database.
+- Experience with Git and CI/CD workflows.
+
+Nice to have
+- Familiarity with Spring Boot and cloud platforms such as AWS is a bonus.
+
+Benefits include paid vacation and medical coverage.
