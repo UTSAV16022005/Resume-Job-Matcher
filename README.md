@@ -1,6 +1,6 @@
 # Resume-Job Matcher
 
-A local-first Streamlit app that compares a resume with a pasted job description. It shows an estimated match score, the closest resume line for every extracted requirement, detected skill overlaps and gaps, and careful suggestions for strengthening the resume.
+A Streamlit tool for comparing resume text with job criteria, inspecting supporting lines and skill gaps, and exporting a match report. It uses a local sentence-transformer model to estimate semantic similarity; the score is not a real ATS result or hiring recommendation.
 
 ## Features
 
